@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  musicgen:
+    build:
+      context: ./app
+    image: musicgen-mit
+    environment:
+      EPOCHS: '3'
+      RNN_UNITS: '256'
+      TEMPERATURE: '0.8'
+    volumes:
+    - ./outputs:/outputs
